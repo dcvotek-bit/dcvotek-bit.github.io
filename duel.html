@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stellaris — Meydan Okuma</title>
+<meta property="og:title" content="Stellaris: Gladyatör Arenası — Meydan okuma!">
+<meta property="og:description" content="Gladyatörümü yenebilir misin? Kodu Stellaris'te gir ve arenaya çık.">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: radial-gradient(circle at 50% 30%, #4a2a14, #140b06 70%); color: #f3e3c0;
+         font-family: Georgia, "Times New Roman", serif; text-align: center; }
+  main { max-width: 440px; padding: 28px 22px; }
+  h1 { font-size: 30px; letter-spacing: 2px; margin: 0 0 6px; color: #ffd98a; }
+  p { font-size: 17px; line-height: 1.5; margin: 10px 0; }
+  .code { font-family: Menlo, Consolas, monospace; font-size: 15px; word-break: break-all; background: #0008;
+          border: 1px solid #a07a3c; border-radius: 10px; padding: 12px; margin: 16px 0; color: #ffe7b0; }
+  a.btn, button { display: block; width: 100%; box-sizing: border-box; margin: 10px 0; padding: 15px; border-radius: 12px;
+          font-size: 18px; font-weight: bold; text-decoration: none; border: 2px solid #c9a24f; cursor: pointer; font-family: inherit; }
+  .primary { background: linear-gradient(#e7b85a, #a8742a); color: #2a1606; }
+  .secondary { background: #0006; color: #f3e3c0; }
+  small { color: #b9a57f; display: block; margin-top: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MEYDAN OKUMA!</h1>
+  <p id="msg">Bir gladyatör seni Stellaris arenasına çağırıyor. Onu yenebilir misin?</p>
+  <div class="code" id="code">—</div>
+  <a class="btn primary" id="open" href="#">Stellaris'te aç</a>
+  <button class="secondary" id="copy">Kodu kopyala</button>
+  <a class="btn secondary" href="https://apps.apple.com/app/id6838049198">App Store'dan indir</a>
+  <small>Oyun yüklüyse "Stellaris'te aç"a dokun. Açılmazsa kodu kopyala, oyunda MEYDAN OKU → YAPIŞTIR → SAVAŞ!</small>
+</main>
+<script>
+  var k = (new URLSearchParams(location.search).get("k") || "").replace(/[^0-9A-Za-z]/g, "").toUpperCase();
+  var code = k ? "STL-" + k.match(/.{1,6}/g).join("-") : "";
+  document.getElementById("code").textContent = code || "Kod bulunamadı";
+  var open = document.getElementById("open");
+  if (k) open.href = "stellaris://duel?k=" + k; else open.style.display = "none";
+  document.getElementById("copy").onclick = function () {
+    if (!code) return;
+    var done = function () { document.getElementById("copy").textContent = "Kopyalandı ✓"; };
+    if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, done); else done();
+  };
+  if (navigator.language && navigator.language.indexOf("tr") !== 0) {
+    document.documentElement.lang = "en";
+    document.querySelector("h1").textContent = "CHALLENGE!";
+    document.getElementById("msg").textContent = "A gladiator challenges you in the Stellaris arena. Can you beat them?";
+    open.textContent = "Open in Stellaris";
+    document.getElementById("copy").textContent = "Copy code";
+    document.querySelectorAll("a.btn")[1].textContent = "Download on the App Store";
+    document.querySelector("small").textContent = "If the game is installed, tap \"Open in Stellaris\". Otherwise copy the code: CHALLENGE → PASTE → FIGHT!";
+  }
+</script>
+</body>
+</html>
