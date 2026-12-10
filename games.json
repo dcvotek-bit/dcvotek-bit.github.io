@@ -2,7 +2,7 @@
   "games": [
     {
       "id": "6845256981",
-      "live": false,
+      "live": true,
       "color": "#7B5BD6",
       "icon": "https://dcvotek-bit.github.io/img/equascale.jpg",
       "name_tr": "EquaScale: Matematik Bulmaca",
