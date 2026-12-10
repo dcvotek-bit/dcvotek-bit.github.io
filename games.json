@@ -1,0 +1,44 @@
+{
+  "games": [
+    {
+      "id": "6845256981",
+      "live": false,
+      "color": "#7B5BD6",
+      "icon": "https://dcvotek-bit.github.io/img/equascale.jpg",
+      "name_tr": "EquaScale: Matematik Bulmaca",
+      "name_en": "EquaScale: Math Puzzle",
+      "desc_tr": "Ağırlıkları sürükle, teraziyi dengele.",
+      "desc_en": "Drag the weights, balance the scale."
+    },
+    {
+      "id": "6844203654",
+      "live": true,
+      "color": "#3BA55C",
+      "icon": "https://dcvotek-bit.github.io/img/zen.jpg",
+      "name_tr": "Zen Bahçe: Su Bulmacası",
+      "name_en": "Zen Garden: Water Puzzle",
+      "desc_tr": "Suyu akıt, bahçeni çiçeklendir.",
+      "desc_en": "Let the water flow, watch your garden bloom."
+    },
+    {
+      "id": "6838049198",
+      "live": true,
+      "color": "#B8862B",
+      "icon": "https://dcvotek-bit.github.io/img/stellaris.jpg",
+      "name_tr": "Stellaris: Gladyatör Arenası",
+      "name_en": "Stellaris: Gladiator Arena",
+      "desc_tr": "Gladyatörünü seç, arenanın efsanesi ol.",
+      "desc_en": "Pick your gladiator, become a legend."
+    },
+    {
+      "id": "6837998063",
+      "live": false,
+      "color": "#2E8FD0",
+      "icon": "",
+      "name_tr": "Akvaryum Hobicisi",
+      "name_en": "Aquarium Hobbyist",
+      "desc_tr": "Bir akvaryumla başla, balık odanı büyüt.",
+      "desc_en": "Start with one tank, grow your fish room."
+    }
+  ]
+}
