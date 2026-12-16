@@ -1,6 +1,26 @@
 {
   "games": [
     {
+      "id": "6837998063",
+      "live": true,
+      "color": "#2E8FD0",
+      "icon": "https://dcvotek-bit.github.io/img/akvaryum.jpg",
+      "name_tr": "Akvaryum Hobicisi",
+      "name_en": "Akvaryum Hobicisi",
+      "desc_tr": "Akvaryumunu kur, balıklarını besle ve üret.",
+      "desc_en": "Build your aquarium, feed and breed your fish."
+    },
+    {
+      "id": "6846977335",
+      "live": true,
+      "color": "#C9803A",
+      "icon": "https://dcvotek-bit.github.io/img/kumsisesi.jpg",
+      "name_tr": "Kum Şişesi",
+      "name_en": "Kum Şişesi: Sand Art Puzzle",
+      "desc_tr": "Renkli kumlarla şişede manzaralar yap.",
+      "desc_en": "Pour coloured sand, create bottle landscapes."
+    },
+    {
       "id": "6845256981",
       "live": true,
       "color": "#7B5BD6",
@@ -29,16 +49,6 @@
       "name_en": "Stellaris: Gladiator Arena",
       "desc_tr": "Gladyatörünü seç, arenanın efsanesi ol.",
       "desc_en": "Pick your gladiator, become a legend."
-    },
-    {
-      "id": "6837998063",
-      "live": false,
-      "color": "#2E8FD0",
-      "icon": "",
-      "name_tr": "Akvaryum Hobicisi",
-      "name_en": "Aquarium Hobbyist",
-      "desc_tr": "Bir akvaryumla başla, balık odanı büyüt.",
-      "desc_en": "Start with one tank, grow your fish room."
     }
   ]
 }
