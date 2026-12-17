@@ -1,6 +1,16 @@
 {
   "games": [
     {
+      "id": "6848527222",
+      "live": false,
+      "color": "#FF7FA6",
+      "icon": "https://dcvotek-bit.github.io/img/lockie.jpg",
+      "name_tr": "Lockie: Pet Widget",
+      "name_en": "Lockie: Pet Widget",
+      "desc_tr": "Kilit ekranında yaşayan minik dost. Arkadaşınla birlikte büyüt.",
+      "desc_en": "A tiny pet on your Lock Screen. Raise it with a friend."
+    },
+    {
       "id": "6837998063",
       "live": true,
       "color": "#2E8FD0",
